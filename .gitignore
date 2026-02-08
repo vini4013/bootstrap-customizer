@@ -1,0 +1,11 @@
+.env
+.env.local
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+uploads/
+downloads/
+temp/
+.vscode/settings.json

@@ -1,0 +1,20 @@
+{
+  "name": "bootstrap-customizer",
+  "version": "1.0.0",
+  "description": "A comprehensive tool for customizing Bootstrap theme, colors, spacing, and optimizing CSS/JS bundles",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "start": "npm start --workspace=server",
+    "server": "npm run dev --workspace=server",
+    "client": "npm run dev --workspace=client"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
